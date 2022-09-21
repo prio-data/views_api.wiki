@@ -1,7 +1,7 @@
 All datasets (or "runs" as they are more commonly known within VIEWS) that are made available via the VIEWS API follow the naming convention 
 `{model name}{model version}_{production run}_{try sequence}`, where:
 
-  - `model name` is a a short label for the prediction model at hand, e.g. the **fatalities** model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
+  - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
 
   - `model version` is a numeric identifier that specifies the concerned version of the aforementioned model, e.g. `001` (from 2022 onwards). Changes to the model(s) in production (such as new ensembling techniques or updates to model compositions) are implemented in batches and documented in the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md). Each batch of changes prompts a new model version, upon which the corresponding numeric identifier is incremented by 1.
 
