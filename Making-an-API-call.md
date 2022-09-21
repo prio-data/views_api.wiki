@@ -1,4 +1,4 @@
-## Making an API call
+## General form of API calls
 
 The general form of the api call is:
 
@@ -37,7 +37,7 @@ For example, [https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/s
 2. A `data` matrix containing calendar `year`, calendar `month`, identifiers for the chosen level of analysis (`country_id/name/ISO`, `priogrid`, see all filters below) and the values for each of the predictions or data points for the given period.
 
 
-### Retrieving multiple models
+## Retrieving multiple models
 
 The API does not require you to go full depth. For example, if you call `https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm`, you will get all the models at the `country-month` level of analysis for all available types of violence.
 
@@ -48,7 +48,7 @@ Note that the order matters, it's always `{loa}/{type_of_violence}/{model}`.
 All filtering works at all levels.
 
 
-### Filters
+## Filters
 
 All filters are treated as `AND`, with the exception of repeating the same filter key, which, where allowed (see below), will be treated as `OR`. This conforms to the OpenAPI standard. All filters are designed to 'fail-safe', i.e. if a filter is wrongly specified or does not exist, it is simply ignored.
 
