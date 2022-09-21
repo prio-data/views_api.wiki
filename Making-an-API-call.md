@@ -2,9 +2,9 @@
 
 The general form of the API call is:
 
-`https://api.viewsforecasting.org/{run_id}/{loa}/[{type_of_violence}/[{model}]]?filters`, where
+`https://api.viewsforecasting.org/{dataset}/{loa}/[{type_of_violence}/[{model}]]?filters`, where
 
-- `/{run_id}`: The dataset of interest, or `run_id` as they are more commonly known within VIEWS (from the idea of 'running' the forecasting models to generate new forecasts). There should be a `current` run which defaults to the most recent data release. You may also choose `run_id` from the list of runs displayed when visiting https://api.viewsforecasting.org. All runs are named in accordance with the VIEWS `run_id` [naming convention](https://github.com/prio-data/views_api/wiki/Naming-conventions). 
+- `/{dataset}`: The dataset of interest, or `run_id` as they are more commonly known within VIEWS (from the idea of 'running' the forecasting models to generate new forecasts). There should be a `current` dataset that defaults to the most recent data release. You may also choose a dataset or `run_id` from the list displayed when visiting https://api.viewsforecasting.org. All datasets/runs are named in accordance with the VIEWS [dataset naming convention](https://github.com/prio-data/views_api/wiki/Naming-conventions). 
 
 - `/{loa}`: The level of analysis (`cm` for country-month, `pgm` for PRIO-GRID-month). Please consult VIEWS' [definitions](https://viewsforecasting.org/methodology/definitions) for further details.
 
