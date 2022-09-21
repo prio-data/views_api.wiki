@@ -12,7 +12,9 @@ The general form of the API call is:
 
 - `/{model}`: The `model_id` for the forecasting or interpretation model from which you seek predictions, or – when applicable – the `variable_id` for the input data variable of interest. See the [codebook](https://github.com/prio-data/views_api/wiki/Codebooks) for the given dataset/run for a list of available models and/or variables. 
 
-For example, [https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/sc_cm_sb_main] will return the following things:
+### Example
+
+For example, https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/sc_cm_sb_main will return the following things:
 
 1. A set of `metadata` objects, containing:
 
