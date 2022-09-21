@@ -16,7 +16,7 @@ The general form of the API call is:
 
 For example, https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/sc_cm_sb_main will return the following things:
 
-1. A set of `metadata` objects, containing:
+**1. A set of `metadata` objects** containing:
 
 - A paging breadcrumb, containing a `next_page` and `prev_page` URL, that allow you to easily access the whole retrieved dataset page-by-page. Following these "next" and "previous" URL links will allow you to access the dataset with ease.
 
@@ -26,7 +26,7 @@ For example, https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/sc
 
 - `models`: A model set (presented as an array) - a list of all the models and/or input variables from which output will be retrieved by the API call.
 
-2. A `data` matrix containing calendar `year`, calendar `month`, identifiers for the chosen level of analysis (`country_id/name/ISO`, `priogrid`, see all filters below) and the values for each of the predictions or data points for the given period.
+**2. A `data` matrix** containing calendar `year`, calendar `month`, identifiers for the chosen level of analysis (`country_id/name/ISO`, `priogrid`, see all filters below) and the values for each of the predictions or data points for the given period.
 
 
 ## Retrieving multiple models or input data variables
