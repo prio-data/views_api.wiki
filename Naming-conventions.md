@@ -1,4 +1,4 @@
-All datasets (or "runs" of the forecasting models, as they are more commonly known within VIEWS) that are made available via the VIEWS API follow the naming convention `{model name}{model version}_{date}_{try sequence}`, where:
+All datasets (or "runs" of the forecasting models, as they are more commonly known within VIEWS) that are made available via the VIEWS API using the naming convention `{model name}{model version}_{date}_{try sequence}`, where:
 
   - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
 
