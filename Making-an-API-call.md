@@ -16,17 +16,17 @@ The general form of the API call is:
 
 For example, https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/sc_cm_sb_main will return the following things:
 
-**1. A set of `metadata` objects** containing:
+- **A set of `metadata` objects** containing:
 
-- A paging breadcrumb, containing a `next_page` and `prev_page` URL, that allow you to easily access the whole retrieved dataset page-by-page. Following these "next" and "previous" URL links will allow you to access the dataset with ease.
+  - A paging breadcrumb, containing a `next_page` and `prev_page` URL, that allow you to easily access the whole retrieved dataset page-by-page. Following these "next" and "previous" URL links will allow you to access the dataset with ease.
 
-- Paging information, containing the total number of pages (`page_count`), rows (`row_count`), pages (`page_count`), as well as the current page (`page_cur`) you are exploring.
+  - Paging information, containing the total number of pages (`page_count`), rows (`row_count`), pages (`page_count`), as well as the current page (`page_cur`) you are exploring.
 
-- `model_tree` : A model tree describing the relations of the models you have selected and will receive output from. Models can be ensembles of other models, and, similarly, can be components of ensembles, arbitrarily nested. This allows you to explore ensembles and components with relative ease (for examle, `sc_cm_sb_main` is composed of a set of models as a parent).
+  - `model_tree` : A model tree describing the relations of the models you have selected and will receive output from. Models can be ensembles of other models, and, similarly, can be components of ensembles, arbitrarily nested. This allows you to explore ensembles and components with relative ease (for examle, `sc_cm_sb_main` is composed of a set of models as a parent).
 
-- `models`: A model set (presented as an array) - a list of all the models and/or input variables from which output will be retrieved by the API call.
+  - `models`: A model set (presented as an array) - a list of all the models and/or input variables from which output will be retrieved by the API call.
 
-**2. A `data` matrix** containing calendar `year`, calendar `month`, identifiers for the chosen level of analysis (`country_id/name/ISO`, `priogrid`, see all filters below) and the values for each of the predictions or data points for the given period.
+- **A `data` matrix** containing calendar `year`, calendar `month`, identifiers for the chosen level of analysis (`country_id/name/ISO`, `priogrid`, see all filters below) and the values for each of the predictions or data points for the given period.
 
 
 ## Retrieving multiple models or input data variables
