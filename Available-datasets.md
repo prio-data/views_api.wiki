@@ -1,7 +1,3 @@
-# Datasets in the ViEWS API
-
-List of datasets accessible via the VIEWS API, coupled with brief descriptions and release dates. A list of available datasets can also be retrieved by visiting https://api.viewsforecasting.org.
-
 All datasets in the VIEWS API are labeled in accordance with the [VIEWS dataset naming convention](https://github.com/prio-data/views_api/wiki/Dataset-naming-conventions), which in turn references the model(s) from which a given set of predictions were generated. A brief overview of the models used to generate the datasets in the API can be found below.
 
 For more information about the models currently in use, please visit our [website](https://viewsforecasting.org) or consult the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md).
