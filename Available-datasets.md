@@ -3,7 +3,7 @@ All datasets in the VIEWS API are labeled in accordance with the [VIEWS dataset 
 For more information about the models currently in use, please visit our [website](https://viewsforecasting.org) or consult the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md).
 
 
-## Conflict predictions
+## Conflict prediction datasets
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- |
@@ -56,7 +56,7 @@ Datasets marked with "(development)" in the model list above were generated over
 | ViEWS-ESCWA  | Developed with funding from UN ESCWA | Dichotomous (probability of at least 25 BRDs per *cm*, and at least 1 BRD per *pgm*) | Country-month (*cm*) and PRIO-GRID-month (*pgm*) | Monthly | 1-36 months ahead | Global at *cm* level, Africa and Middle East at *pgm* level | NA (private) | Forthcoming |
 
 
-## Predictor/feature data
+## Input data/predictor datasets
 
 | Dataset                          | Start date        | End date          | Release date   |
 | ------------------------------   | ----------------- | ----------------- | -------------- |
