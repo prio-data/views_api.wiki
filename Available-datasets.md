@@ -2,6 +2,7 @@ All datasets in the VIEWS API are labeled in accordance with the [VIEWS dataset 
 
 For more information about the models currently in use, please visit our [website](https://viewsforecasting.org) or consult the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md).
 
+# Datasets
 
 ## Conflict prediction datasets
 
@@ -46,8 +47,15 @@ For more information about the models currently in use, please visit our [websit
 
 Datasets marked with "(development)" in the model list above were generated over the course of model and/or API development, published for testing and/or record-keeping purposes only. Please do not use or cite these datasets.
 
+## Input data/predictor datasets
 
-### About the prediction models
+| Dataset                          | Related model     | Related model version  | Start date  | End date    | Release date   |
+| ------------------------------   | ----------------- | ---------------------- | ----------- | ----------- | -------------- |
+| escwa_features_2021_05_01 *      | ViEWS-ESCWA       | NA                     | 1990-01     | 2021-03     | 2021-05        |
+
+\* The label for this dataset deviates from the standard naming convention since it was released before the current naming convention was put into practise. This dataset contains input data on a selection of the predictors that informed the ViEWS-ESCWA model. In this case, `2021_05` refers to the release date of the dataset. `01` is a default addition required by the API architecture – it holds no meaning for this specific dataset. 
+
+# About the prediction models
 
 | Model          | Description                             | Outcome          | Levels of analysis (LOA) | Temporal resolution | Temporal scope   | Spatial scope  | Source code   | Further reading   |
 | -------------- | ----------------------------------------| ---------------- | ----------------------- | ------------------- | ---------------- | -------------- | --------------------- | --------------------- |
@@ -55,11 +63,3 @@ Datasets marked with "(development)" in the model list above were generated over
 | ViEWS2  | Developed with funding from ERC | Dichotomous (probability of at least 25 BRDs per *cm*, and at least 1 BRD per *pgm*) | Country-month (*cm*) and PRIO-GRID-month (*pgm*) | Monthly | 1-36 months ahead | Global at *cm* level, Africa and Middle East at *pgm* level | [OpenViEWS2](https://github.com/UppsalaConflictDataProgram/OpenViEWS2) | [Hegre et al. 2021](https://doi.org/10.1177/0022343320962157) |
 | ViEWS-ESCWA  | Developed with funding from UN ESCWA | Dichotomous (probability of at least 25 BRDs per *cm*, and at least 1 BRD per *pgm*) | Country-month (*cm*) and PRIO-GRID-month (*pgm*) | Monthly | 1-36 months ahead | Global at *cm* level, Africa and Middle East at *pgm* level | NA (private) | Forthcoming |
 
-
-## Input data/predictor datasets
-
-| Dataset                          | Start date        | End date          | Release date   |
-| ------------------------------   | ----------------- | ----------------- | -------------- |
-| escwa_features_2021_05_01 *      | 1990-01           | 2021-03           | 2021-05        |
-
-\* The label for this dataset deviates from the standard naming convention since it was released before the current naming convention was put into practise. This dataset contains input data on a selection of the predictors that informed the ViEWS-ESCWA model. In this case, `2021_05` refers to the release date of the dataset. `01` is a default addition required by the API architecture – it holds no meaning for this specific dataset. 
