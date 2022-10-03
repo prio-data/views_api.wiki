@@ -38,6 +38,13 @@ For more information about the models currently in use, please visit our [websit
 | escwa_2021_04_01               | ViEWS-ESCWA      |  NA             | 2021-02           | 2021-03 – 2024-02    | 2021-04        |
 | escwa_2021_03_01               | ViEWS-ESCWA      |  NA             | 2022-01           | 2021-02 – 2024-01    | 2021-03        |
 | escwa_2021_02_01               | ViEWS-ESCWA      |  NA             | 2020-12           | 2021-01 – 2023-12    | 2021-02        |
+| escwa_data_2021_10_01      | ViEWS-ESCWA (development)     |  NA              | 2021-08           | 2021-09 – 2024-08    | 2021-10       |
+| f_2021_06_01               | ViEWS-ESCWA (development)     |  NA              | 2021-04           | 2021-05 – 2024-04    | 2021-06       |
+| d_2021_02_01               | ViEWS-ESCWA (development)     |  NA              | 2020-12           | 2021-01 – 2023-12    | 2021-02       |
+
+### Development datasets
+
+Datasets marked with "(development)" in the model list above were generated over the course of model and/or API development, published for testing and/or record-keeping purposes only. Please do not use or cite these datasets.
 
 
 ### About the prediction models
@@ -48,20 +55,11 @@ For more information about the models currently in use, please visit our [websit
 | ViEWS2  | Developed with funding from ERC | Dichotomous (probability of at least 25 BRDs per *cm*, and at least 1 BRD per *pgm*) | Country-month (*cm*) and PRIO-GRID-month (*pgm*) | Monthly | 1-36 months ahead | Global at *cm* level, Africa and Middle East at *pgm* level | [OpenViEWS2](https://github.com/UppsalaConflictDataProgram/OpenViEWS2) | [Hegre et al. 2021](https://doi.org/10.1177/0022343320962157) |
 | ViEWS-ESCWA  | Developed with funding from UN ESCWA | Dichotomous (probability of at least 25 BRDs per *cm*, and at least 1 BRD per *pgm*) | Country-month (*cm*) and PRIO-GRID-month (*pgm*) | Monthly | 1-36 months ahead | Global at *cm* level, Africa and Middle East at *pgm* level | NA (private) | Forthcoming |
 
-### Development datasets
-
-Conflict prediction datasets generated over the course of model and/or API development, published for testing purposes only. Please do not use or cite these datasets for any other purposes.
-
-| Dataset                    | Model name       | Model version    | Last input data   | Forecasting window   | Release date   |
-| ---------------------------| -----------------| ---------------- | ----------------- | -------------------- | -------------- |
-| escwa_data_2021_10_01      | ViEWS-ESCWA      |  NA              | 2021-08           | 2021-09 – 2024-08    | 2021-10       |
-| f_2021_06_01               | ViEWS-ESCWA      |  NA              | 2021-04           | 2021-05 – 2024-04    | 2021-06       |
-| d_2021_02_01               | ViEWS-ESCWA      |  NA              | 2020-12           | 2021-01 – 2023-12    | 2021-02       |
-
-
 
 ## Predictor/feature data
 
-| Dataset                        | Start date        | End date          | Release date   |
-| ------------------------------ | ----------------- | ----------------- | -------------- |
-| escwa_features_2021_05_01      | 1990-01           | 2021-03           | 2021-05        |
+| Dataset                          | Start date        | End date          | Release date   |
+| ------------------------------   | ----------------- | ----------------- | -------------- |
+| escwa_features_2021_05_01 *      | 1990-01           | 2021-03           | 2021-05        |
+
+\* The label for this dataset deviates from the standard naming convention since it was released before the current naming convention was put into practise. This dataset contains input data on a selection of the predictors that informed the ViEWS-ESCWA model. In this case, `2021_05` refers to the release date of the dataset. `01` is a default addition required by the API architecture – it holds no meaning for this specific dataset. 
