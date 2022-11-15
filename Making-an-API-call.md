@@ -1,35 +1,43 @@
-## General form of API calls
+## How to make an API call
 
-The general form of the API call is:
+The general form of the api call is:
 
-`https://api.viewsforecasting.org/{dataset}/{loa}/[{type_of_violence}/[{model}]]?filters`, where
+`https://api.viewsforecasting.org/{run}/{loa}/[{type_of_violence}/[{variable}]]?filters`, where
 
-- `/{dataset}`: The dataset of interest, or `run_id` as they are more commonly known within VIEWS (from the idea of 'running' the forecasting models to generate new forecasts). There should be a `current` dataset that defaults to the most recent data release. You may also choose a dataset or `run_id` from the list displayed when visiting https://api.viewsforecasting.org. All datasets/runs are named in accordance with the VIEWS [dataset naming convention](https://github.com/prio-data/views_api/wiki/Naming-conventions). 
+- `/{run}`: The `run_id` for fetching forecasts. There should be a `current` run which defaults to the most recent data release. You may also choose `run_id` in the conventional format `{model name}{model version}_{production run}_{try sequence}`, where
+
+  - `model name` is a a short label for the prediction model at hand, e.g. the **fatalities** model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
+
+  - `model version` is a numeric identifier that specifies the concerned version of the aforementioned model, e.g. `001` (from 2022 onwards). Changes to the model(s) in production (such as new ensembling techniques or updates to model compositions) are implemented in batches and documented in the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md). Each batch of changes prompts a new model version, upon which the corresponding numeric identifier is incremented by 1.
+
+  - `production run` specifies the data release from the aforementioned model and model version. From 2022 onwards, all production runs in ViEWS are named by means of the calendar year (`YYYY`) and calendar month (`MM`) of the last data that informs a given run, e.g. `2022_07`. Prior to 2022, the production runs were named in accordance with the year and month of the data release at hand.
+
+  - `try sequence` indicates whether the aforementioned production run required any bug fixes prior to successful completion. If the production run was completed on the first attempt, the try counter is given the default value of `t01` (`01` prior to 2022). For each additional attempt, the counter is incremented by 1. Errors and resolutions are documented in the model changelog.
 
 - `/{loa}`: The level of analysis (`cm` for country-month, `pgm` for PRIO-GRID-month). Please consult VIEWS' [definitions](https://viewsforecasting.org/methodology/definitions) for further details.
 
 - `/{type_of_violence}`: The type of violence for which you want forecasts (state-based conflict (`sb`), non-state conflict (`ns`), or one-sided violence (`os`); see our [definitions](https://viewsforecasting.org/methodology/definitions) for more information). Some API nodes contain data from **predictors**, i.e. individual features informing the forecasts. They can be obtained by using the (`px`) node at this level.
 
-- `/{model}`: The `model_id` for the forecasting or interpretation model from which you seek predictions, or – when applicable – the `variable_id` for the input data variable of interest. See the [codebook](https://github.com/prio-data/views_api/wiki/Codebooks) for the given dataset/run for a list of available models and/or variables. 
+- `/{variable}`: The model or variable of interest. See the codebook for each dataset at https://api.viewsforecasting.org/{run}/codebook for a list of available variables. 
 
-### Example
+- `/{partition}`: The partition of data to retrieve (`predict`, `eval` or `calib`), see the [data partitions](https://viewsforecasting.org/methodology/definitions description on our website for more information.
 
-For example, https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/sc_cm_sb_main will return the following things:
+For example, [https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/sc_cm_sb_main] will return the following things:
 
-- **A set of `metadata` objects** containing:
+1. A set of `metadata` objects, containing:
 
-  - A paging breadcrumb, containing a `next_page` and `prev_page` URL, that allow you to easily access the whole retrieved dataset page-by-page. Following these "next" and "previous" URL links will allow you to access the dataset with ease.
+- A paging breadcrumb, containing a `next_page` and `prev_page` URL, that allow you to easily access the whole retrieved dataset page-by-page. Following these "next" and "previous" URL links will allow you to access the dataset with ease.
 
-  - Paging information, containing the total number of pages (`page_count`), rows (`row_count`), pages (`page_count`), as well as the current page (`page_cur`) you are exploring.
+- Paging information, containing the total number of pages (`page_count`), rows (`row_count`), pages (`page_count`), as well as the current page (`page_cur`) you are exploring.
 
-  - `model_tree` : A model tree describing the relations of the models you have selected and will receive output from. Models can be ensembles of other models, and, similarly, can be components of ensembles, arbitrarily nested. This allows you to explore ensembles and components with relative ease (for examle, `sc_cm_sb_main` is composed of a set of models as a parent).
+- `model_tree` : A model tree describing the relations of the models you have selected and will receive output from. Models can be ensembles of other models, and, similarly, can be components of ensembles, arbitrarily nested. This allows you to explore ensembles and components with relative ease (for examle, `sc_cm_sb_main` is composed of a set of models as a parent).
 
-  - `models`: A model set (presented as an array) - a list of all the models and/or input variables from which output will be retrieved by the API call.
+- `models`: A model set (presented as an array) - a list of all the models from which output will be retrieved by the API call.
 
-- **A `data` matrix** containing calendar `year`, calendar `month`, identifiers for the chosen level of analysis (`country_id/name/ISO`, `priogrid`, see all filters below) and the values for each of the predictions or data points for the given period.
+2. A `data` matrix containing calendar `year`, calendar `month`, identifiers for the chosen level of analysis (`country_id/name/ISO`, `priogrid`, see all filters below) and the values for each of the predictions or data points for the given period.
 
 
-## Retrieving multiple models or input data variables
+### Retrieving multiple models
 
 The API does not require you to go full depth. For example, if you call `https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm`, you will get all the models at the `country-month` level of analysis for all available types of violence.
 
@@ -40,7 +48,7 @@ Note that the order matters, it's always `{loa}/{type_of_violence}/{model}`.
 All filtering works at all levels.
 
 
-## Filters
+### Filters
 
 All filters are treated as `AND`, with the exception of repeating the same filter key, which, where allowed (see below), will be treated as `OR`. This conforms to the OpenAPI standard. All filters are designed to 'fail-safe', i.e. if a filter is wrongly specified or does not exist, it is simply ignored.
 
@@ -86,3 +94,4 @@ Mixing the three parameters above will be interpreted as `AND`, i.e. `date_end=2
 **4. Paging and keys:**
 
 TBC
+
