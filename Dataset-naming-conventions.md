@@ -19,7 +19,7 @@ All prediction datasets (or "runs" of the forecasting models, as they are more c
 
 Datasets that contain data on selected input variables, or "predictors", informing the *current* prediction model are labelled as follows:
 
-`predictors-{model name}{model version}_0000_00_00`, where:
+`predictors_{model name}{model version}_0000_00_00`, where:
 
   - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
 
@@ -37,7 +37,7 @@ In practise, we replace `0000_00_00` in the dataset name with `{end date}_00`.
 
 Input datasets that are not longer updated are thus named as follows:
 
-`predictors-{model name}{model version}_{end date}_00`, where:
+`predictors_{model name}{model version}_{end date}_00`, where:
 
   - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
 
