@@ -7,7 +7,8 @@ For more information about the models currently in use, please visit our [websit
 ## Conflict prediction datasets
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   |
-| ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- |
+| ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- 
+| fatalities001_2022_11_t01      | fatalities       |  001            | 2022-11           | 2022-12 – 2025-11    | 2022-12-22     |
 | fatalities001_2022_10_t01      | fatalities       |  001            | 2022-10           | 2022-11 – 2025-10    | 2022-11-24     |
 | fatalities001_2022_09_t01      | fatalities       |  001            | 2022-09           | 2022-10 – 2025-09    | 2022-10-31     |
 | fatalities001_2022_08_t01      | fatalities       |  001            | 2022-08           | 2022-09 – 2025-08    | 2022-10-10     |
