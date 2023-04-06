@@ -8,6 +8,8 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- |
+| fatalities001_2023_02_t01.     | fatalities.      |  001            | 2023-02           | 2023-03 - 2026-2     | 2023-04-06     |
+| fatalities001_2023_01_t01      | fatalities       |  001            | 2023-01           | 2023-02 - 2026-1     | 2023-04-06     |      
 | fatalities001_2023_00_t01      | fatalities       |  001            | 2022-12           | 2023-01 - 2025-12    | 2023-01-27     |
 | fatalities001_2022_11_t01      | fatalities       |  001            | 2022-11           | 2022-12 – 2025-11    | 2022-12-22     |
 | fatalities001_2022_10_t01      | fatalities       |  001            | 2022-10           | 2022-11 – 2025-10    | 2022-11-24     |
