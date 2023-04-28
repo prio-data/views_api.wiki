@@ -8,6 +8,7 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- |
+| fatalities001_2023_03_t01      | fatalities       |  001            | 2023-03           | 2023-04 - 2026-3     | 2023-04-27     |
 | fatalities001_2023_02_t01      | fatalities       |  001            | 2023-02           | 2023-03 - 2026-2     | 2023-04-06     |
 | fatalities001_2023_01_t01      | fatalities       |  001            | 2023-01           | 2023-02 - 2026-1     | 2023-04-06     |      
 | fatalities001_2023_00_t01      | fatalities       |  001            | 2022-12           | 2023-01 - 2025-12    | 2023-01-27     |
@@ -22,6 +23,7 @@ For more information about the models currently in use, please visit our [websit
 | fatalities001_2022_03_t01      | fatalities       |  001            | 2022-03           | 2022-04 – 2025-03    | 2022-07-18     |
 | fatalities001_2022_02_t01      | fatalities       |  001            | 2022-02           | 2022-03 – 2025-02    | 2022-07-18     |
 | fatalities001_2022_01_t01      | fatalities       |  001            | 2022-01           | 2022-02 – 2025-01    | 2022-07-18     |
+| fatalities001_2022_00_t01      | fatalities       |  001            | 2021-12           | 2022-01 - 2024-12    | 2023-04-27     |
 | r_2021_12_01                   | ViEWS            |  2              | 2021-10           | 2021-11 – 2024-10    | 2021-12        |
 | r_2021_11_01                   | ViEWS            |  2              | 2021-09           | 2021-10 – 2024-08    | 2021-11        |
 | r_2021_10_01                   | ViEWS            |  2              | 2021-08           | 2021-09 – 2024-08    | 2021-10        |
