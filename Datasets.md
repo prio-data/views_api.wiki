@@ -113,7 +113,9 @@ Input datasets that are not longer updated are thus named as follows:
   - `end date` specifies the last calendar year (`YYYY`) and month (`MM`) that the dataset covers, e.g. `2022_07` for a dataset that runs up until and including July 2022. 
 
 
-# The prediction models behind the datasets
+# VIEWS model library
+
+This section provides a brief overview of the prediction models that generated the datasets available via the VIEWS API. For more information about each model, please consult the methodology pages on the [VIEWS website](https://viewsforecasting.org).  
 
 | Model          | Model version          | Description                             | Outcome          | Levels of analysis (LOA) | Temporal resolution | Temporal scope   | Spatial scope  | Source code   | Further reading   |
 | -------------- | -------------- | ----------------------------------------| ---------------- | ----------------------- | ------------------- | ---------------- | -------------- | --------------------- | --------------------- |
