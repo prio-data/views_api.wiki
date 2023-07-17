@@ -113,7 +113,7 @@ Input datasets that are not longer updated are thus named as follows:
   - `end date` specifies the last calendar year (`YYYY`) and month (`MM`) that the dataset covers, e.g. `2022_07` for a dataset that runs up until and including July 2022. 
 
 
-# Overview of the VIEWS prediction models behind the datasets
+# The prediction models behind the datasets
 
 | Model          | Model version          | Description                             | Outcome          | Levels of analysis (LOA) | Temporal resolution | Temporal scope   | Spatial scope  | Source code   | Further reading   |
 | -------------- | -------------- | ----------------------------------------| ---------------- | ----------------------- | ------------------- | ---------------- | -------------- | --------------------- | --------------------- |
