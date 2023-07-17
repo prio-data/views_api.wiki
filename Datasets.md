@@ -2,7 +2,7 @@ All datasets in the VIEWS API are labeled in accordance with the VIEWS dataset n
 
 For more information about the models currently in use, please visit our [website](https://viewsforecasting.org) and consult the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md).
 
-# Dataset library
+# Available datasets
 
 ## Conflict prediction datasets
 
