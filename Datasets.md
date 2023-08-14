@@ -8,11 +8,12 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Metadata   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
-| fatalities002_2023_06_t01      | fatalities       |  002            | 2023-05           | 2023-06 - 2026-5     | 2023-06-30     | |
-| fatalities002_2023_05_t01      | fatalities       |  002            | 2023-04           | 2023-05 - 2026-4     | 2023-06-09     | |
-| fatalities001_2023_03_t01      | fatalities       |  001            | 2023-03           | 2023-04 - 2026-3     | 2023-04-27     | |
-| fatalities001_2023_02_t01      | fatalities       |  001            | 2023-02           | 2023-03 - 2026-2     | 2023-04-06     | |
-| fatalities001_2023_01_t01      | fatalities       |  001            | 2023-01           | 2023-02 - 2026-1     | 2023-04-06     | |      
+| fatalities002_2023_06_t01      | fatalities       |  002            | 2023-06           | 2023-07 - 2026-06     | 2023-06-30     | |
+| fatalities002_2023_05_t01      | fatalities       |  002            | 2023-05           | 2023-06 - 2026-05     | 2023-06-09     | |
+| fatalities002_2023_04_t01      | fatalities       |  002            | 2023-04           | 2023-05 - 2026-04     | 2023-06-09     | |
+| fatalities001_2023_03_t01      | fatalities       |  001            | 2023-03           | 2023-04 - 2026-03     | 2023-04-27     | |
+| fatalities001_2023_02_t01      | fatalities       |  001            | 2023-02           | 2023-03 - 2026-02     | 2023-04-06     | |
+| fatalities001_2023_01_t01      | fatalities       |  001            | 2023-01           | 2023-02 - 2026-01     | 2023-04-06     | |      
 | fatalities001_2023_00_t01      | fatalities       |  001            | 2022-12           | 2023-01 - 2025-12    | 2023-01-27     | |
 | fatalities001_2022_11_t01      | fatalities       |  001            | 2022-11           | 2022-12 – 2025-11    | 2022-12-22     | |
 | fatalities001_2022_10_t01      | fatalities       |  001            | 2022-10           | 2022-11 – 2025-10    | 2022-11-24     | |
