@@ -60,9 +60,9 @@ For more information about the models currently in use, please visit our [websit
 
 ## Input data/predictor datasets
 
-| Dataset                          | Related model     | Related model version  | Start date  | End date    | Release date   | Codebook |
+| Dataset                          | Related model     | Related model version  | Start date  | End date    | Release date   | Metadata |
 | ------------------------------   | ----------------- | ---------------------- | ----------- | ----------- | -------------- |
-| predictors_fatalities002_0000_00 *      | fatalities       | 002                     | 1990-01     | Updated monthly     | 2023-09, updated monthly        | [Via the API](https://api.viewsforecasting.org/predictors_fatalities002_0000_00/codebook)
+| predictors_fatalities002_0000_00 *      | fatalities       | 002                     | 1990-01     | Updated monthly     | 2023-09, updated monthly        | [Codebook](https://api.viewsforecasting.org/predictors_fatalities002_0000_00/codebook) |
 | escwa_features_2021_05_01 *      | ViEWS-ESCWA       | NA                     | 1990-01     | 2021-03     | 2021-05        | |
 
 \* The label for this dataset deviates from the standard naming convention since it was released before the current naming convention was put into practise. This dataset contains input data on a selection of the predictors that informed the ViEWS-ESCWA model. In this case, `2021_05` refers to the release date of the dataset. `01` is a default addition required by the API architecture – it holds no meaning for this specific dataset. 
