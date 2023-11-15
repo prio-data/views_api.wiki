@@ -1,3 +1,5 @@
+# How to access VIEWS data
+
 ## Step 1: Identify your dataset and variable(s) of interest
 
 Please consult the [list of available datasets](https://github.com/prio-data/views_api/wiki/Available-datasets) to learn more about the available datasets, and the corresponding [codebooks](https://github.com/prio-data/views_api/wiki/Codebooks) to browse the variables they contain. 
