@@ -1,4 +1,4 @@
-All datasets in the VIEWS API are labeled in accordance with the VIEWS dataset naming convention, which in turn references the model(s) from which a given set of predictions were generated. A brief overview of both the naming convention and the models used to generate the datasets in the API can be found below.
+All datasets in the VIEWS API are labeled in accordance with the [VIEWS dataset naming convention](https://github.com/prio-data/views_api/wiki/Dataset-naming-conventions), which in turn references the [VIEWS model(s)](https://github.com/prio-data/views_api/wiki/VIEWS-model-library) from which a given set of predictions were generated. 
 
 For more information about the models currently in use, please visit our [website](https://viewsforecasting.org) and consult the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md).
 
