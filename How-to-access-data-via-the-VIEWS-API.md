@@ -1,4 +1,16 @@
-## How to make an API call
+## Step 1: Identify your dataset and variable(s) of interest
+
+Please consult the [list of available datasets](https://github.com/prio-data/views_api/wiki/Available-datasets) to learn more about the available datasets, and the corresponding [codebooks](https://github.com/prio-data/views_api/wiki/Codebooks) to browse the variables they contain. 
+
+## Step 2: Make an API call
+
+There are two ways to construct an API call. You may use our [self-documenting and interactive query manipulation tool](https://api.viewsforecasting.org/docs), or construct the call yourself. 
+
+### The query manipulation tool
+
+Our [self-documenting and interactive query manipulation tool](https://api.viewsforecasting.org/docs) can help you create a URL based on your selection of dataset and variable(s) of interest (see step 1). The tool will deliver the data in JSON format directly in your browser. It can also help you download the data in csv format. 
+
+### Constructing an API call manually
 
 The general form of the api call is:
 
@@ -37,7 +49,7 @@ For example, [https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm/sb/s
 2. A `data` matrix containing calendar `year`, calendar `month`, identifiers for the chosen level of analysis (`country_id/name/ISO`, `priogrid`, see all filters below) and the values for each of the predictions or data points for the given period.
 
 
-### Retrieving multiple models
+#### Retrieving multiple models
 
 The API does not require you to go full depth. For example, if you call `https://api.viewsforecasting.org/fatalities001_2022_07_t01/cm`, you will get all the models at the `country-month` level of analysis for all available types of violence.
 
@@ -48,7 +60,7 @@ Note that the order matters, it's always `{loa}/{type_of_violence}/{model}`.
 All filtering works at all levels.
 
 
-### Filters
+#### Filters
 
 All filters are treated as `AND`, with the exception of repeating the same filter key, which, where allowed (see below), will be treated as `OR`. This conforms to the OpenAPI standard. All filters are designed to 'fail-safe', i.e. if a filter is wrongly specified or does not exist, it is simply ignored.
 
@@ -91,7 +103,20 @@ Mixing the three parameters above will be interpreted as `AND`, i.e. `date_end=2
   - For advanced use, a `steps` boolean parameter is given. Only use this if you fully understand the VIEWS methodology and need the individual steps. Due to large data sizes, also reduce the pagesize for best results. Note that this flag only makes sense if `data=True` and has no effect for dynamically simulated (dynasim/ds) models or similar.
 
 
-**4. Paging and keys:**
+## Step 3 (optional): Download the data as csv
 
-TBC
+If you prefer to download the data as csv, there are three options readily available:
+
+1. Use the query manipulation tool. 
+
+2. Add `?is_csv=true` at the end of your manually constructed API call and run the call (the URL you have created) in your browser. The data will download automatically. 
+
+3. Paste your API call into our [helper notebook](https://github.com/prio-data/views_api/blob/master/DataExploration/Fetch%20and%20download%20data%20from%20the%20VIEWS%20API.ipynb) to fetch and download the selected data as a csv file. 
+
+# Questions?
+
+Please consult the rest of the wiki section for more information and examples of how to construct an API call. Should any questions remain, please don't hesitate to reach out to the VIEWS team at [views@pcr.uu.se](mailto:views@pcr.uu.se).
+
+
+
 
