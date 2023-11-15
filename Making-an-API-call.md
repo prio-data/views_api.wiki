@@ -56,7 +56,7 @@ All filters are treated as `AND`, with the exception of repeating the same filte
 
   - `iso`: An ISO country code in 3-letter format (e.g. `JPN`). A list is allowed by repeating the key, which will then be treated as `OR` (e.g. `iso=JPN&iso=CHN` will retrieve data for both China and Japan).
 
-  - `country_id`: A VIEWS-specific country ID in integer form (e.g. `237`). A list is allowed by repeating the key, which will be treated as `OR` (e.g. `country_id=47&country_id=50` will retrieve data for both Burkina Faso and Mali). A matrix of the VIEWS country IDs with corresponding country names and gwcodes can be downloaded from the [resource page](https://viewsforecasting.org/resources/#downloads) on our website.
+  - `countryid`: A VIEWS-specific country ID in integer form (e.g. `237`). A list is allowed by repeating the key, which will be treated as `OR` (e.g. `countryid=47&countryid=50` will retrieve data for both Burkina Faso and Mali). A matrix of the VIEWS country IDs with corresponding country names and gwcodes can be downloaded from the [resource page](https://viewsforecasting.org/resources/#downloads) on our website.
 
   - `gwcode`: A country ID from the [Gleditsch & Ward (1999)](https://doi.org/10.1080/03050629908434958) system membership list. A list is allowed by repeating the key, which will be treated as `OR`, shown by the examples above.
 
