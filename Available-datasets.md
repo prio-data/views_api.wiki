@@ -2,9 +2,7 @@ All datasets in the VIEWS API are labeled in accordance with the [VIEWS dataset 
 
 For more information about the models currently in use, please visit our [website](https://viewsforecasting.org) and consult the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md).
 
-# Available datasets
-
-## Conflict prediction datasets
+# Conflict prediction datasets
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Metadata   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
@@ -64,7 +62,7 @@ For more information about the models currently in use, please visit our [websit
 
 \* Datasets marked with "(development)" in the model list above were generated over the course of model and/or API development, published for testing and/or record-keeping purposes only. Please do not use or cite these datasets.
 
-## Input data/predictor datasets
+# Input data/predictor datasets
 
 | Dataset                              | Related model     | Related model version  | Start date  | End date | Update schedule | Released | Metadata |
 | ----------------------------------   | ----------------- | ---------------------- | ----------- | -------- | -------------- | ------- |  -------- |
