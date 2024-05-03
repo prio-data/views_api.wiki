@@ -6,10 +6,8 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Metadata   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
-| fatalities002_2024_03_t01      | fatalities       |  002            | 2024-01           | 2024-04 - 2027-03    | 2024-05-03     |
-|
-| fatalities002_2024_02_t01      | fatalities       |  002            | 2024-01           | 2024-03 - 2027-02    | 2024-04-01     |
-|                                
+| fatalities002_2024_03_t01      | fatalities       |  002            | 2024-03           | 2024-04 - 2027-03    | 2024-05-03     |
+| fatalities002_2024_02_t01      | fatalities       |  002            | 2024-02           | 2024-03 - 2027-02    | 2024-04-01     |
 | fatalities002_2024_01_t01      | fatalities       |  002            | 2024-01           | 2024-02 - 2027-01    | 2024-03-01     | |
 | fatalities002_2023_12_t01      | fatalities       |  002            | 2023-12           | 2024-01 - 2026-12    | 2024-01-31     | |
 | fatalities002_2023_11_t01      | fatalities       |  002            | 2023-11           | 2023-12 - 2026-11    | 2023-12-23     | |
@@ -75,4 +73,3 @@ For more information about the models currently in use, please visit our [websit
 | escwa_features_2021_05_01 *          | ViEWS-ESCWA       | NA                     | 1990-01     | 2021-03  | Static         | 2021-05 | [Codebook](https://api.viewsforecasting.org/escwa_features_2021_05_01/codebook) |
 
 \* The label for this dataset deviates from the standard naming convention since it was released before the current naming convention was put into practise. This dataset contains input data on a selection of the predictors that informed the ViEWS-ESCWA model. In this case, `2021_05` refers to the release date of the dataset. `01` is a default addition required by the API architecture – it holds no meaning for this specific dataset. 
-
