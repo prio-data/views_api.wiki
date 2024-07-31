@@ -6,6 +6,7 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Metadata   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
+| fatalities002_2024_06_t01      | fatalities       |  002            | 2024-06           | 2024-07 - 2027-06    | 2024-07-30     |
 | fatalities002_2024_05_t01      | fatalities       |  002            | 2024-05           | 2024-06 - 2027-05    | 2024-06-26     |
 | fatalities002_2024_04_t01      | fatalities       |  002            | 2024-04           | 2024-05 - 2027-04    | 2024-05-27     |
 | fatalities002_2024_03_t01      | fatalities       |  002            | 2024-03           | 2024-04 - 2027-03    | 2024-05-03     |
