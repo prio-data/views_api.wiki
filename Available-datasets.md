@@ -7,25 +7,25 @@ For more information about the models currently in use, please visit our [websit
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
 | fatalities002_2024_09_t01      | fatalities       |  002            | 2024-09           | 2024-10 - 2027-09    | 2024-10-31     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_09_t01/codebook)
-| fatalities002_2024_08_t01      | fatalities       |  002            | 2024-08           | 2024-09 - 2027-08    | 2024-09-30     | [Codebook](https://api.viewsforecasting.org/fatalities002_2024_08_t01/codebook)
-| fatalities002_2024_07_t01      | fatalities       |  002            | 2024-07           | 2024-08 - 2027-07    | 2024-08-30     |
-| fatalities002_2024_06_t01      | fatalities       |  002            | 2024-06           | 2024-07 - 2027-06    | 2024-07-30     |
-| fatalities002_2024_05_t01      | fatalities       |  002            | 2024-05           | 2024-06 - 2027-05    | 2024-06-26     |
-| fatalities002_2024_04_t01      | fatalities       |  002            | 2024-04           | 2024-05 - 2027-04    | 2024-05-27     |
-| fatalities002_2024_03_t01      | fatalities       |  002            | 2024-03           | 2024-04 - 2027-03    | 2024-05-03     |
-| fatalities002_2024_02_t01      | fatalities       |  002            | 2024-02           | 2024-03 - 2027-02    | 2024-04-01     |
-| fatalities002_2024_01_t01      | fatalities       |  002            | 2024-01           | 2024-02 - 2027-01    | 2024-03-01     | |
-| fatalities002_2023_12_t01      | fatalities       |  002            | 2023-12           | 2024-01 - 2026-12    | 2024-01-31     | |
-| fatalities002_2023_11_t01      | fatalities       |  002            | 2023-11           | 2023-12 - 2026-11    | 2023-12-23     | |
-| fatalities002_2023_10_t02      | fatalities       |  002            | 2023-10           | 2023-11 - 2026-10    | 2023-12-23     | |
-| fatalities002_2023_09_t02      | fatalities       |  002            | 2023-09           | 2023-10 - 2026-09    | 2023-12-23     | |
-| fatalities002_2023_10_t01      | fatalities       |  002            | 2023-10           | 2023-11 - 2026-10    | 2023-12-06     | |
-| fatalities002_2023_09_t01      | fatalities       |  002            | 2023-09           | 2023-10 - 2026-09    | 2023-11-02     | |
-| fatalities002_2023_08_t01      | fatalities       |  002            | 2023-08           | 2023-09 - 2026-08    | 2023-10-03     | |
-| fatalities002_2023_07_t01      | fatalities       |  002            | 2023-07           | 2023-08 - 2026-07    | 2023-08-30     | |
-| fatalities002_2023_06_t01      | fatalities       |  002            | 2023-06           | 2023-07 - 2026-06    | 2023-07-30     | |
-| fatalities002_2023_05_t01      | fatalities       |  002            | 2023-05           | 2023-06 - 2026-05    | 2023-07-09     | |
-| fatalities002_2023_04_t01      | fatalities       |  002            | 2023-04           | 2023-05 - 2026-04    | 2023-06-09     | |
+| fatalities002_2024_08_t01      | fatalities       |  002            | 2024-08           | 2024-09 - 2027-08    | 2024-09-30     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_08_t01/codebook)
+| fatalities002_2024_07_t01      | fatalities       |  002            | 2024-07           | 2024-08 - 2027-07    | 2024-08-30     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_07_t01/codebook)
+| fatalities002_2024_06_t01      | fatalities       |  002            | 2024-06           | 2024-07 - 2027-06    | 2024-07-30     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_06_t01/codebook)
+| fatalities002_2024_05_t01      | fatalities       |  002            | 2024-05           | 2024-06 - 2027-05    | 2024-06-26     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_05_t01/codebook)
+| fatalities002_2024_04_t01      | fatalities       |  002            | 2024-04           | 2024-05 - 2027-04    | 2024-05-27     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_04_t01/codebook)
+| fatalities002_2024_03_t01      | fatalities       |  002            | 2024-03           | 2024-04 - 2027-03    | 2024-05-03     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_03_t01/codebook)
+| fatalities002_2024_02_t01      | fatalities       |  002            | 2024-02           | 2024-03 - 2027-02    | 2024-04-01     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_02_t01/codebook)
+| fatalities002_2024_01_t01      | fatalities       |  002            | 2024-01           | 2024-02 - 2027-01    | 2024-03-01     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_01_t01/codebook) |
+| fatalities002_2023_12_t01      | fatalities       |  002            | 2023-12           | 2024-01 - 2026-12    | 2024-01-31     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_12_t01/codebook) |
+| fatalities002_2023_11_t01      | fatalities       |  002            | 2023-11           | 2023-12 - 2026-11    | 2023-12-23     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_11_t01/codebook) |
+| fatalities002_2023_10_t02      | fatalities       |  002            | 2023-10           | 2023-11 - 2026-10    | 2023-12-23     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_10_t01/codebook) |
+| fatalities002_2023_09_t02      | fatalities       |  002            | 2023-09           | 2023-10 - 2026-09    | 2023-12-23     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_09_t01/codebook) |
+| fatalities002_2023_10_t01      | fatalities       |  002            | 2023-10           | 2023-11 - 2026-10    | 2023-12-06     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_08_t10/codebook) |
+| fatalities002_2023_09_t01      | fatalities       |  002            | 2023-09           | 2023-10 - 2026-09    | 2023-11-02     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_07_t09/codebook) |
+| fatalities002_2023_08_t01      | fatalities       |  002            | 2023-08           | 2023-09 - 2026-08    | 2023-10-03     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_06_t08/codebook) |
+| fatalities002_2023_07_t01      | fatalities       |  002            | 2023-07           | 2023-08 - 2026-07    | 2023-08-30     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_05_t07/codebook) |
+| fatalities002_2023_06_t01      | fatalities       |  002            | 2023-06           | 2023-07 - 2026-06    | 2023-07-30     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_04_t06/codebook) |
+| fatalities002_2023_05_t01      | fatalities       |  002            | 2023-05           | 2023-06 - 2026-05    | 2023-07-09     |[Codebook](https://api.viewsforecasting.org/fatalities002_2023_03_t05/codebook) |
+| fatalities002_2023_04_t01      | fatalities       |  002            | 2023-04           | 2023-05 - 2026-04    | 2023-06-09     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_03_t04/codebook) |
 | fatalities001_2023_03_t01      | fatalities       |  001            | 2023-03           | 2023-04 - 2026-03    | 2023-04-27     | |
 | fatalities001_2023_02_t01      | fatalities       |  001            | 2023-02           | 2023-03 - 2026-02    | 2023-04-06     | |
 | fatalities001_2023_01_t01      | fatalities       |  001            | 2023-01           | 2023-02 - 2026-01    | 2023-04-06     | |      
