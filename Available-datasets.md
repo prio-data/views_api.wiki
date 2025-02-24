@@ -6,6 +6,7 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
+| fatalities002_2025_01_t01      | fatalities       |  002            | 2025-01           | 2025-02 - 2028-01    | 2025-02-24    |[Codebook](https://api.viewsforecasting.org/fatalities002_2025_01_t01/codebook)
 | fatalities002_2024_12_t01      | fatalities       |  002            | 2024-12           | 2025-01 - 2027-12    | 2025-01-27    |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_12_t01/codebook)
 | fatalities002_2024_11_t01      | fatalities       |  002            | 2024-11           | 2024-12 - 2027-11    | 2025-01-11    |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_11_t01/codebook)
 | fatalities002_2024_10_t01      | fatalities       |  002            | 2024-10           | 2024-11 - 2027-10    | 2024-11-27     |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_10_t01/codebook)
