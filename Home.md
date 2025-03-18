@@ -134,7 +134,7 @@ If you prefer to download the data as csv, there are three options readily avail
 
 # Questions?
 
-Please consult the rest of the wiki section for more information and examples of how to construct an API call. Should any questions remain, please don't hesitate to reach out to the VIEWS team at [views@pcr.uu.se](mailto:views@pcr.uu.se).
+Please consult the rest of the wiki section for more information and examples of how to construct an API call. Should any questions remain, please don't hesitate to reach out to the VIEWS team at [info@viewsforecasting.org](mailto:info@viewsforecasting.org).
 
 
 
