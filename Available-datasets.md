@@ -7,12 +7,16 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
-| fatalities002_2025_03_t01      | fatalities       |  002            | 2025-03           | 2025-04 - 2028-03   | **_Estimated release mid-May 2025_**    | TBA
+| fatalities002_2025_07_t01      | fatalities       |  002            | 2025-07           | 2025-08 - 2028-07   | **End of July**    | TBA
 
 # Conflict prediction datasets
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
+| fatalities002_2025_06_t01      | fatalities       |  002            | 2025-06           | 2025-07 - 2028-06   | 2025-07-23    | [Codebook](https://api.viewsforecasting.org/fatalities002_2025_06_t01/codebook)
+| fatalities002_2025_05_t01      | fatalities       |  002            | 2025-05           | 2025-06 - 2028-05   | 2025-07-23    | [Codebook](https://api.viewsforecasting.org/fatalities002_2025_05_t01/codebook)
+| fatalities002_2025_04_t01      | fatalities       |  002            | 2025-04           | 2025-05 - 2028-04   | 2025-07-23    | [Codebook](https://api.viewsforecasting.org/fatalities002_2025_04_t01/codebook)
+| fatalities002_2025_03_t01      | fatalities       |  002            | 2025-03           | 2025-04 - 2028-03   | 2025-07-23    | [Codebook](https://api.viewsforecasting.org/fatalities002_2025_03_t01/codebook)
 | fatalities002_2025_02_t01      | fatalities       |  002            | 2025-02           | 2025-03 - 2028-02    | 2025-03-28    |[Codebook](https://api.viewsforecasting.org/fatalities002_2025_02_t01/codebook)
 | fatalities002_2025_01_t01      | fatalities       |  002            | 2025-01           | 2025-02 - 2028-01    | 2025-02-24    |[Codebook](https://api.viewsforecasting.org/fatalities002_2025_01_t01/codebook)
 | fatalities002_2024_12_t01      | fatalities       |  002            | 2024-12           | 2025-01 - 2027-12    | 2025-01-27    |[Codebook](https://api.viewsforecasting.org/fatalities002_2024_12_t01/codebook)
