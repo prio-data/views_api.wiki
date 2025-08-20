@@ -7,7 +7,7 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
-| fatalities002_2025_07_t01      | fatalities       |  002            | 2025-07           | 2025-08 - 2028-07   | **End of July**    | TBA
+| fatalities002_2025_07_t01      | fatalities       |  002            | 2025-07           | 2025-08 - 2028-07   | **End of August**    | TBA
 
 # Conflict prediction datasets
 
