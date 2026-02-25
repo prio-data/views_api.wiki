@@ -7,12 +7,13 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
-| fatalities003_2026_01_t01      | fatalities       |  003            | 2026-01           | 2026-02 - 2029-01   | End of February. **Please note that the fatalities002 model was discontinued in November 2025, now replaced with fatalities003.**    | TBA
+| fatalities003_2026_02_t01      | fatalities       |  003            | 2026-02           | 2026-03 - 2029-02   | End of March.   | TBA
 
 # Conflict prediction datasets
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
+| fatalities003_2026_01_t01      | fatalities       |  003            | 2026-01           | 2026-02 - 2029-01   | 2026-02-25    | [Codebook](https://api.viewsforecasting.org/fatalities003_2026_01_t01/codebook)
 | fatalities003_2025_12_t01      | fatalities       |  003            | 2025-12           | 2026-01 - 2028-12   | 2026-01-30    | [Codebook](https://api.viewsforecasting.org/fatalities003_2025_12_t01/codebook)
 | fatalities003_2025_11_t01      | fatalities       |  003            | 2025-11           | 2025-12 - 2028-11   | 2025-12-28    | [Codebook](https://api.viewsforecasting.org/fatalities003_2025_11_t01/codebook)
 | fatalities003_2025_10_t01      | fatalities       |  003            | 2025-10           | 2025-11 - 2028-10   | 2025-11-27    | [Codebook](https://api.viewsforecasting.org/fatalities003_2025_10_t01/codebook)
@@ -96,9 +97,10 @@ For more information about the models currently in use, please visit our [websit
 
 # Input data/predictor datasets
 
-| Dataset                              | Related model     | Related model version  | Start date  | End date | Update schedule | Released | Metadata |
+| Dataset                              | Related model     | Related model version  | Start date  | End date | Update schedule | First released | Codebook |
 | ----------------------------------   | ----------------- | ---------------------- | ----------- | -------- | -------------- | ------- |  -------- |
-| predictors_fatalities002_0000_00     | fatalities        | 002                    | 1990-01     | Rolling  | Monthly        | 2023-09 |[Codebook](https://api.viewsforecasting.org/predictors_fatalities002_0000_00/codebook) |
+| predictors_fatalities003_0000_00     | fatalities        | 003                    | 1990-01     | Rolling  | Monthly        | 2023-09 |[Codebook](https://api.viewsforecasting.org/predictors_fatalities002_0000_00/codebook) |
+| predictors_fatalities002_2025_12     | fatalities        | 002                    | 1990-01     | 2025-12  | Monthly        | 2023-09 |[Codebook](https://api.viewsforecasting.org/predictors_fatalities002_0000_00/codebook) |
 | escwa_features_2021_05_01 *          | ViEWS-ESCWA       | NA                     | 1990-01     | 2021-03  | Static         | 2021-05 | [Codebook](https://api.viewsforecasting.org/escwa_features_2021_05_01/codebook) |
 
 \* The label for this dataset deviates from the standard naming convention since it was released before the current naming convention was put into practise. This dataset contains input data on a selection of the predictors that informed the ViEWS-ESCWA model. In this case, `2021_05` refers to the release date of the dataset. `01` is a default addition required by the API architecture – it holds no meaning for this specific dataset. 
