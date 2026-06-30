@@ -7,12 +7,13 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
-| fatalities003_2026_05_t01      | fatalities       |  003            | 2026-05          | 2026-06 - 2029-05   | End of June   | TBA
+| fatalities003_2026_05_t01      | fatalities       |  003            | 2026-06          | 2026-07 - 2029-06   | End of July   | TBA
 
 # Conflict prediction datasets
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
+| fatalities003_2026_05_t01      | fatalities       |  003            | 2026-05          | 2026-06 - 2029-05   | 2026-06-29   | [Codebook](https://api.viewsforecasting.org/fatalities003_2026_05_t01/codebook)
 | fatalities003_2026_04_t01      | fatalities       |  003            | 2026-04           | 2026-05 - 2029-04   | 2026-05-28   | [Codebook](https://api.viewsforecasting.org/fatalities003_2026_04_t01/codebook)
 | fatalities003_2026_03_t01      | fatalities       |  003            | 2026-03           | 2026-04 - 2029-03   | 2026-04-28   | [Codebook](https://api.viewsforecasting.org/fatalities003_2026_03_t01/codebook)
 | fatalities003_2026_02_t01      | fatalities       |  003            | 2026-02           | 2026-03 - 2029-02   | 2026-03-31    | [Codebook](https://api.viewsforecasting.org/fatalities003_2026_02_t01/codebook)
