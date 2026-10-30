@@ -7,7 +7,7 @@ For more information about the models currently in use, please visit our [websit
 
 | Dataset                        | Model name       | Model version   | Last input data   | Forecasting window   | Release date   | Codebook   |
 | ------------------------------ | -----------------| --------------- | ----------------- | -------------------- | -------------- | -------------- |
-| fatalities003_2026_10_t01      | fatalities       |  003            | 2026-10           | 2026-11 - 2029-10   | End of Nov   | [Codebook TBC](https://api.viewsforecasting.org/fatalities003_2026_10_t01/codebook)
+| fatalities003_2026_10_t01      | fatalities       |  003            | 2026-10           | 2026-11 - 2029-10    | End of Nov   | [Codebook TBC]()
 
 # Conflict prediction datasets
 
