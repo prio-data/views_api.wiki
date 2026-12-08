@@ -1,6 +1,8 @@
+All datasets released through this API in December 2026 onwards are available under a [CC by-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. For uses beyond what the CC by-SA license permits, please contact us at [info@viewsforecasting.org](mailto:info@viewsforecasting.org). 
+
 All datasets in the VIEWS API are labeled in accordance with the [VIEWS dataset naming convention](https://github.com/prio-data/views_api/wiki/Dataset-naming-conventions), which in turn references the [VIEWS model(s)](https://github.com/prio-data/views_api/wiki/VIEWS-model-library) from which a given set of predictions were generated. 
 
-For more information about the models currently in use, please visit our [website](https://viewsforecasting.org) and consult the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md).
+For more information about the models currently in use, please visit our [website](https://viewsforecasting.org).
 
 
 # Next planned data release
