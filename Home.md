@@ -4,6 +4,8 @@
 
 Please consult the [list of available datasets](https://github.com/prio-data/views_api/wiki/Available-datasets) to learn more about the available datasets, and the corresponding [codebooks](https://github.com/prio-data/views_api/wiki/Codebooks) to browse the variables they contain. 
 
+All datasets released through this API in December 2026 onwards are available under a [CC by-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. For uses beyond what the CC by-SA license permits, please contact us at [info@viewsforecasting.org](mailto:info@viewsforecasting.org). 
+
 ## Step 2: Make an API call
 
 There are two ways to construct an API call. You may use our [self-documenting and interactive query manipulation tool](https://api.viewsforecasting.org/docs), or construct the call yourself. 
