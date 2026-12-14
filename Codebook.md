@@ -8,12 +8,6 @@ To learn more about the naming conventions for the VIEWS models and correspondin
 
 # Additional resources
 
-## Data dictionary
-
-Dictionary of the terms listed in the codebooks associated with datasets in the VIEWS API. 
-
-[...]
-
 ## Data transformation library
 
 A number of data transforms are referenced in the codebooks for the VIEWS datasets. These are transforms applied to the raw/source data prior to ingestion into the internal VIEWS database, from where the VIEWS models retrieve their training and calibration data. The transforms are built into the CLI [`viewser`](https://github.com/prio-data/viewser/wiki) and available for further study and consultation therein (_requires access to the internal VIEWS database with which `viewser` communicates_).  
