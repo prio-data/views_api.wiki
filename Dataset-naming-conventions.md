@@ -4,7 +4,7 @@ All prediction datasets (or "runs" of the forecasting models, as they are more c
 
 `{model name}{model version}_{date}_{try sequence}`, where:
 
-  - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
+  - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/models/.
 
   - `model version` is a numeric identifier that specifies the concerned version of the aforementioned model, e.g. `001` (from 2022 onwards). Changes to the model(s) in production (such as new ensembling techniques or updates to model compositions) are implemented in batches and documented in the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md). Each batch of changes prompts a new model version, upon which the corresponding numeric identifier is incremented by 1.
 
@@ -21,9 +21,9 @@ Datasets that contain data on selected input variables, or "predictors", informi
 
 `predictors_{model name}{model version}_0000_00_00`, where:
 
-  - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
+  - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/models/.
 
-  - `model version` is a numeric identifier that specifies the concerned version of the aforementioned model, e.g. `001` (from 2022 onwards). Changes to the model(s) in production (such as new ensembling techniques or updates to model compositions) are implemented in batches and documented in the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md). Each batch of changes prompts a new model version, upon which the corresponding numeric identifier is incremented by 1.
+  - `model version` is a numeric identifier that specifies the concerned version of the aforementioned model, e.g. `001` (from 2022 onwards). 
 
   - `0000_00_00` is an indication that the dataset is being updated on a monthly basis. 
 
@@ -39,9 +39,9 @@ Input datasets that are not longer updated are thus named as follows:
 
 `predictors_{model name}{model version}_{end date}_00`, where:
 
-  - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/methodology.
+  - `model name` is a a short label for the prediction model at hand, e.g. the *fatalities* model that is currently in production. To learn more about current and deprecated VIEWS models, please visit https://viewsforecasting.org/models/.
 
-  - `model version` is a numeric identifier that specifies the concerned version of the aforementioned model, e.g. `001` (from 2022 onwards). See the [model changelog](https://github.com/prio-data/viewsforecasting/blob/main/CHANGELOG.md) for more information on each version.
+  - `model version` is a numeric identifier that specifies the concerned version of the aforementioned model, e.g. `001` (from 2022 onwards).
 
   - `end date` specifies the last calendar year (`YYYY`) and month (`MM`) that the dataset covers, e.g. `2022_07` for a dataset that runs up until and including July 2022. 
 
